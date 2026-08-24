@@ -1,0 +1,18 @@
+# Nexus Dynamics
+
+> AI automation and operational systems consultancy based in the Netherlands, serving scoped remote engagements.
+
+Contact: nexusdynamics.consulting@gmail.com
+Website: https://nexusdynamics.ai
+
+## Services
+- [AI Automation](https://nexusdynamics.ai/services/ai-automation/): Turn repetitive work into controlled workflows that remain inspectable, reversible, and owned by the people responsible for the process.
+- [Data Intelligence](https://nexusdynamics.ai/services/data-intelligence/): Make operational information searchable and decision-ready without hiding source quality, missing data, or uncertainty.
+- [Process Engineering](https://nexusdynamics.ai/services/process-engineering/): Find where work waits, repeats, fails, or loses ownership, then test a smaller and safer operating path.
+- [Cybersecurity Readiness](https://nexusdynamics.ai/services/cybersecurity-readiness/): Establish what is protected, what evidence exists, which gaps matter most, and exactly how remediation will be retested.
+- [Customer Service Automation](https://nexusdynamics.ai/services/customer-service-automation/): Give every support request a visible state, owner, next update, safe fallback, and evidence-backed resolution path.
+- [Web Accessibility and Performance](https://nexusdynamics.ai/services/web-accessibility-performance/): Find what prevents people and browsers from using a site, separate automated observations from manual judgment, and provide a retestable remediation backlog.
+- [Revenue Operations](https://nexusdynamics.ai/services/revenue-operations/): Turn public and approved business signals into prioritized conversations, while keeping evidence, consent, and human approval attached to every action.
+
+## Evidence boundary
+Public pages describe scope, inputs, deliverables, verification, and limitations. Nexus Dynamics does not guarantee search rankings, revenue, legal compliance, security, or other client outcomes before observed client acceptance evidence exists.

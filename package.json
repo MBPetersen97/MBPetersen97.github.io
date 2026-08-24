@@ -1,0 +1,24 @@
+{
+  "name": "nexus-dynamics-public-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "npm run test:html && npm run test:links && npm run test:browser && npm run test:worker",
+    "test:html": "html-validate \"public/**/*.html\"",
+    "test:links": "node tests/link-quality.mjs",
+    "test:browser": "node tests/browser-quality.mjs",
+    "test:worker": "node tests/lead-worker.mjs",
+    "test:lighthouse": "node tests/lighthouse-quality.mjs",
+    "serve": "node tests/serve.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.13.0",
+    "@playwright/test": "1.62.1",
+    "chrome-launcher": "1.2.1",
+    "html-validate": "11.10.0",
+    "lighthouse": "13.4.1",
+    "linkinator": "8.0.4",
+    "wrangler": "4.125.0"
+  }
+}

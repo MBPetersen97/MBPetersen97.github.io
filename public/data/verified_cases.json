@@ -1,0 +1,4 @@
+{
+  "cases": {},
+  "_sync_note": "Deploy step copies this from runtime/website/verified_cases.json (written by nexus_core/backend/services/content_generator.py whenever /verifycase marks a case verified). Empty here until that sync step exists and a case has actually been verified."
+}

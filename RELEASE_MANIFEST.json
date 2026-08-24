@@ -1,0 +1,13 @@
+{
+  "schema_version": "nexus-public-site-release-v1",
+  "created_at": "2026-08-24T22:08:37Z",
+  "ok": true,
+  "release_type": "github_pages_static",
+  "target": "C:\\Users\\maxpe\\.vscode\\Nexus_Dynamics\\runtime\\public_site_marketing\\releases\\github",
+  "file_count": 40,
+  "blocked_file_names": [],
+  "secret_pattern_count": 0,
+  "source_content_sha256": "e320be888714fb08053b1a8ab4626de8122922ddc61fec9e87143f6c90119652",
+  "contact_fallback": "direct_email",
+  "web_form_backend_included": false
+}

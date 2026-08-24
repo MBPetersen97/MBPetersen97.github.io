@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="description" content="A practical evidence-first framework for selecting business automation opportunities, defining acceptance tests, and controlling failure, data, and rollback risk.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nexus Dynamics">
+<meta property="og:title" content="How to Prioritize Business Automation Without Automating the Wrong Work | Nexus Dynamics">
+<meta property="og:description" content="A practical evidence-first framework for selecting business automation opportunities, defining acceptance tests, and controlling failure, data, and rollback risk.">
+<meta property="og:url" content="https://nexusdynamics.ai/insights/how-to-prioritize-business-automation/">
+<meta property="og:image" content="https://nexusdynamics.ai/assets/nexus-operations-hero.webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Operational workflow, evidence, and approval systems on a consultancy workstation">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f3a52">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<title>How to Prioritize Business Automation Without Automating the Wrong Work | Nexus Dynamics</title>
+<link rel="canonical" href="https://nexusdynamics.ai/insights/how-to-prioritize-business-automation/">
+
+
+<link rel="icon" href="/assets/nexus.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="256x256" href="/assets/nexus-icon-256.png">
+<link rel="apple-touch-icon" href="/assets/nexus-icon-256.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Prioritize Business Automation Without Automating the Wrong Work","description":"A practical evidence-first framework for selecting business automation opportunities, defining acceptance tests, and controlling failure, data, and rollback risk.","datePublished":"2026-08-24","dateModified":"2026-08-24","mainEntityOfPage":"https://nexusdynamics.ai/insights/how-to-prioritize-business-automation/","author":{"@type":"Organization","name":"Nexus Dynamics","url":"https://nexusdynamics.ai"},"publisher":{"@type":"Organization","name":"Nexus Dynamics","logo":{"@type":"ImageObject","url":"https://nexusdynamics.ai/assets/nexus-icon-256.png"}}}</script>
+<script src="/assets/site.js" defer></script>
+</head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="shell header-row">
+    <a class="brand" href="/" aria-label="Nexus Dynamics home">
+      <img src="/assets/nexus-icon-256.png" width="34" height="34" alt="">
+      <span>Nexus Dynamics</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary"><a href="/services/">Services</a><a href="/#approach">Approach</a><a href="/insights/" aria-current="page">Insights</a><a href="/contact/">Contact</a></nav>
+    <div class="header-actions">
+      <a class="language-link" href="/nl/" lang="nl">NL</a>
+      <a class="button button-small" href="/contact/">Discuss a problem</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation" data-menu-button><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" data-mobile-nav><a href="/services/">Services</a><a href="/#approach">Approach</a><a href="/insights/" aria-current="page">Insights</a><a href="/contact/">Contact</a><a class="button" href="/contact/">Discuss a problem</a></nav>
+</header>
+<main id="main"><article class="article shell narrow"><p class="eyebrow">Operational guide</p><h1>How to Prioritize Business Automation Without Automating the Wrong Work</h1><p class="article-deck">Automation should reduce controlled work, not hide an unstable process behind a faster interface. This guide provides a repeatable first decision path.</p><p class="legal-date">Published 24 August 2026 &middot; 8 minute read</p>
+<h2>1. Start with the work, not the model</h2><p>A useful candidate is a recurring unit of work with a known owner, a visible input, a checkable output, and an exception route. Begin by collecting several representative examples and one failure. Describe what a competent person checks before they accept the work. If nobody owns the result or can describe a correct output, automation is premature.</p>
+<h2>2. Score the candidate on six decision factors</h2><div class="table-wrap"><table><thead><tr><th>Factor</th><th>Useful signal</th><th>Stop signal</th></tr></thead><tbody><tr><td>Volume</td><td>Repeated often enough to measure</td><td>Rare work with no stable pattern</td></tr><tr><td>Decision clarity</td><td>Rules and exceptions can be stated</td><td>Success depends on unrecorded judgment</td></tr><tr><td>Reversibility</td><td>Output can be reviewed or rolled back</td><td>One action creates irreversible harm</td></tr><tr><td>Data boundary</td><td>Approved inputs can be minimized</td><td>Secrets must leave the approved environment</td></tr><tr><td>Failure visibility</td><td>A failed or uncertain state is detectable</td><td>Errors can remain silent until a customer notices</td></tr><tr><td>Owner capacity</td><td>An accountable person can review exceptions</td><td>No owner can maintain or stop the workflow</td></tr></tbody></table></div>
+<h2>3. Establish a comparable baseline</h2><p>Record cycle time, waiting time, rework, error categories, exception rate, and operator effort for the same unit of work the prototype will process. Use a small but representative period and keep the definition stable. A faster prototype is not an improvement when it shifts correction work to another team or lowers output quality.</p>
+<h2>4. Prototype behind an approval boundary</h2><p>Use synthetic or approved data first. Keep external messages, account changes, payments, deployments, and destructive actions disabled. The prototype should expose its input, transformation, evidence, uncertainty, proposed output, and the exact person who may approve it. Add timeout, duplicate, malformed-input, denied-access, unavailable-dependency, and rollback scenarios before considering production.</p>
+<h2>5. Define acceptance before tuning</h2><p>Acceptance criteria should identify the sample, expected behavior, tolerance, guardrails, evidence location, reviewer, and rollback trigger. Separate deterministic checks from human judgment. For AI-assisted steps, measure unsupported claims, source coverage, exception detection, and reviewer correction rather than relying on a single model score.</p>
+<h2>6. Release the smallest useful boundary</h2><p>Start with recommendation or draft mode when risk is material. Observe real work, compare it with the baseline, and keep a review period long enough to include ordinary exceptions. Expand authority only after the current boundary has reliable evidence and a tested recovery route.</p>
+<h2>Decision rule</h2><blockquote>Automate when the work is owned, observable, bounded, testable, and recoverable. Redesign or clarify the process first when one of those conditions is missing.</blockquote>
+<h2>Public foundations</h2><ul class="source-list"><li><a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST AI Risk Management Framework</a><span>Risk and trustworthiness vocabulary</span></li><li><a href="https://csrc.nist.gov/pubs/sp/800/218/final">NIST Secure Software Development Framework</a><span>Secure development lifecycle</span></li></ul>
+<div class="article-cta"><h2>Apply the framework to one real workflow.</h2><p>An anonymized example and the responsible role are enough for an initial scope discussion.</p><a class="button" href="/contact/?service=ai-automation">Discuss the workflow</a></div></article></main><footer class="site-footer">
+  <div class="shell footer-grid">
+    <div><strong>Nexus Dynamics</strong><p>AI automation and operational systems, scoped and verified before release.</p></div>
+    <nav aria-label="Services"><strong>Services</strong><a href="/services/ai-automation/">AI automation</a><a href="/services/cybersecurity-readiness/">Cybersecurity readiness</a><a href="/services/web-accessibility-performance/">Web evidence sprint</a></nav>
+    <nav aria-label="Company"><strong>Company</strong><a href="/insights/">Insights</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Website terms</a></nav>
+    <div><strong>Reach us</strong><a href="mailto:nexusdynamics.consulting@gmail.com">nexusdynamics.consulting@gmail.com</a><p>Netherlands. Remote engagements by scoped agreement.</p></div>
+  </div>
+  <div class="shell footer-bottom"><span>&copy; <span data-year>2026</span> Nexus Dynamics</span><span>No tracking cookies or advertising pixels.</span></div>
+</footer>
+</body>
+</html>
